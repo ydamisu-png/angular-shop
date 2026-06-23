@@ -1,3 +1,5 @@
+﻿# angular-shop
+
 # OnlineStore
 
 This is a online store app implemented using Angular 4.
@@ -50,3 +52,4 @@ Before running the tests make sure you are serving the app via `ng serve`.
 * should be able to navigate to cart page from cart popup.
 * should be able to add product to cart from product page.
 * should be able to remove product from cart page.
+
